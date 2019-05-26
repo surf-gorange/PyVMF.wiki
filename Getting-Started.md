@@ -44,8 +44,8 @@ for solid in v.get_all_from_visgroup("exampleVisgroup"):
 center = Vertex(0, 0, 0)
 
 for i, solid in enumerate(v.get_solids()):
-    solid.move(128, 0, math.cos(j*3))
-    solid.rotate_y(center, j*3)
+    solid.move(128, 0, math.cos(i*3))
+    solid.rotate_y(center, i*3)
         
 v.export("test2.vmf")
 ```
