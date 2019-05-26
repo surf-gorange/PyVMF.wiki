@@ -71,7 +71,7 @@ This snippet takes all solids arranged from lowest solid center x position to hi
 
 # Important Notes
 
-Almost everything can be accessed as class variables, `v.versioninfo.mapversion` for example, but if the variable can't be found, even though it should exist, you can check the `dic` dictionary, which gathers all variables that haven't been coded in, this is especially important for Entities (because there are so many different ones), so to access it's variables, using `e` as example of an entity: `e.dic["target_name"]`
+Almost everything can be accessed as class variables, `v.versioninfo.mapversion` for example, but if the variable can't be found, even though it should exist, you can check the `other` dictionary, which gathers all variables that haven't been coded in, this is especially important for Entities (because there are so many different ones), so to access it's variables, using `e` as example of an entity: `e.other["target_name"]`
 
 PyVMF does NOT currently support creating solids from scratch, an easy fix is to add a solid in the VMF and just copy it.
 
