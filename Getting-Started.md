@@ -51,8 +51,26 @@ v.export("test2.vmf")
 ```
 This snippet takes solids from the visgroup `exampleVisgroup`, makes 150 copies, then rotates them all around the center of the map in a circle.
 
-# Important Note
+---
+
+```python
+import PyVMF
+
+v = PyVMF.load_vmf("test.vmf")
+
+for solid in v.sort_by_attribute(v.get_solids(), "center.x"):
+    for disp_matrix in solid.get_displacement_sides(matrix_instead_of_side=True):
+        for x in range(disp_matrix.size):
+            for y in range(disp_matrix.size):
+                p = disp_matrix.get(x, y)
+                p.move((0, 0, 1), x*y)
+        
+v.export("test2.vmf")
+```
+This snippet takes all solids arranged from lowest solid center x position to highest, it then looks for any displacements. Once found it modifies it into a cool curved shape.  
+
+# Important Notes
 
 Almost everything can be accessed as class variables, `v.versioninfo.mapversion` for example, but if the variable can't be found, even though it should exist, you can check the `dic` dictionary, which gathers all variables that haven't been coded in, this is especially important for Entities (because there are so many different ones), so to access it's variables, using `e` as example of an entity: `e.dic["target_name"]`
 
-
+If you want information on how long the VMF export takes, you can enable `VMF.info_in_console = True`, it provides a progress bar, and other such information.
