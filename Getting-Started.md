@@ -1,6 +1,6 @@
 # Installation
 
-Install by using either pip: `pip install pyvmf`
+Install by using either ~pip: `pip install pyvmf`~ TODO
 
 or by adding `PyVMF.py` to your project directory.
 
