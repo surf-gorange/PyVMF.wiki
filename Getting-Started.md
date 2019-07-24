@@ -11,7 +11,7 @@ or by adding `PyVMF.py` to your project directory.
 Once in python:
 
 ```python
-import PyVMF
+from PyVMF import *
 
 v = PyVMF.load_vmf("test.vmf")
 
@@ -30,7 +30,7 @@ This snippet moves every solid that has the `nodraw` texture up 64 units and add
 ---
 
 ```python
-import PyVMF
+from PyVMF import *
 import math
 
 v = PyVMF.load_vmf("test.vmf")
@@ -54,7 +54,7 @@ This snippet takes solids from the visgroup `exampleVisgroup`, makes 150 copies,
 ---
 
 ```python
-import PyVMF
+from PyVMF import *
 
 v = PyVMF.load_vmf("test.vmf")
 
