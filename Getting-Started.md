@@ -13,7 +13,7 @@ Once in python:
 ```python
 from PyVMF import *
 
-v = PyVMF.load_vmf("test.vmf")
+v = load_vmf("test.vmf")
 
 v.visgroups.new_visgroup("abcd")
 
@@ -33,7 +33,7 @@ This snippet moves every solid that has the `nodraw` texture up 64 units and add
 from PyVMF import *
 import math
 
-v = PyVMF.load_vmf("test.vmf")
+v = load_vmf("test.vmf")
 
 for solid in v.get_all_from_visgroup("exampleVisgroup"):
     for i in range(150):
@@ -56,7 +56,7 @@ This snippet takes solids from the visgroup `exampleVisgroup`, makes 150 copies,
 ```python
 from PyVMF import *
 
-v = PyVMF.load_vmf("test.vmf")
+v = load_vmf("test.vmf")
 
 for solid in v.sort_by_attribute(v.get_solids(), "center.x"):
     for disp_matrix in solid.get_displacement_sides(matrix_instead_of_side=True):
