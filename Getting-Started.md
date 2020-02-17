@@ -63,7 +63,7 @@ for solid in v.sort_by_attribute(v.get_solids(), "center.x"):
         for x in range(disp_matrix.size):
             for y in range(disp_matrix.size):
                 p = disp_matrix.get(x, y)
-                p.move((0, 0, 1), x*y)
+                p.set((0, 0, 1), x*y)
         
 v.export("test2.vmf")
 ```
